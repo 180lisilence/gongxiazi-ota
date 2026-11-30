@@ -1,9 +1,9 @@
 {
- "versionCode": 1187,
- "versionName": "2.15.0",
- "changelog": "1. 更新源改为 GitHub Releases：检查更新不再走自建服务器带宽\n2. 检查更新双源自动回退：GitHub 不可达自动切 8082\n3. 下载加速镜像：直链慢时自动尝试 ghfast.top / gh-proxy.com\n4. 保留 SHA256 校验、断点续传、一键安装",
- "size": 37360760,
- "sha256": "788a3fc9b20022ef1f3cb6b0e96d707cf5b809dd58d0507ac4c93a42e7a1c9c1",
- "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.15.0/gongxiazi-2.15.0.apk",
+ "versionCode": 1188,
+ "versionName": "2.16.0",
+ "changelog": "1. 我的：帮助与反馈直达帮助中心，关于页显示真实版本号并可检查更新\n2. 消息：会话/频道/通知全部可点，未读角标可清零，通知支持全部已读与侧滑删除\n3. 项目：新建项目（名称/描述/颜色）、项目详情（改名、描述、文件增删、在里面新建任务、删除项目）\n4. 发现：搜索框实时过滤，快捷入口可用，条目可进详情并直达连接器/技能库/新任务\n5. 专家中心：顶部可搜索过滤，点专家进详情，可复制专属提示词并直接开会话\n6. 产物页「导出文件」改为真实落盘并在提示里给出路径",
+ "size": 37230220,
+ "sha256": "171eae40c9fef8781e6d77abdaeb19e717657b44b5bc5df523544697afccbefb",
+ "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.16.0/gongxiazi-2.16.0.apk",
  "force": false
 }
