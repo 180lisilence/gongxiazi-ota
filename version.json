@@ -1,9 +1,9 @@
 {
- "versionCode": 1188,
- "versionName": "2.16.0",
- "changelog": "1. 我的：帮助与反馈直达帮助中心，关于页显示真实版本号并可检查更新\n2. 消息：会话/频道/通知全部可点，未读角标可清零，通知支持全部已读与侧滑删除\n3. 项目：新建项目（名称/描述/颜色）、项目详情（改名、描述、文件增删、在里面新建任务、删除项目）\n4. 发现：搜索框实时过滤，快捷入口可用，条目可进详情并直达连接器/技能库/新任务\n5. 专家中心：顶部可搜索过滤，点专家进详情，可复制专属提示词并直接开会话\n6. 产物页「导出文件」改为真实落盘并在提示里给出路径",
+ "versionCode": 1189,
+ "versionName": "2.17.0",
+ "changelog": "1. 我的页：所有条目图标补齐并统一着色，去掉与底部 Tab 重复的「发现」入口\n2. 退出登录改为淡红底 + 红字 + 描边，并加二次确认，避免误触\n3. 项目页：色块改为项目首字，不同项目一眼可辨\n4. 消息页：系统通知改用喇叭图标区分，未读角标移到头像右上角，时间不再挤在角标旁\n5. 移除顶部重复铃铛，未读角标统一挂到「消息」Tab 上\n6. 副标题灰色加深一档，浅底可读性提升",
  "size": 37230220,
- "sha256": "171eae40c9fef8781e6d77abdaeb19e717657b44b5bc5df523544697afccbefb",
- "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.16.0/gongxiazi-2.16.0.apk",
+ "sha256": "464643ce2e52cd7fd9a8819ce4efcfd03855a3ddde8ca5fd383885705dad4f9e",
+ "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.17.0/gongxiazi-2.17.0.apk",
  "force": false
 }
