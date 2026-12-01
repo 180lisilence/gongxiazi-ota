@@ -1,11 +1,1 @@
-{
-  "versionName": "2.22.0",
-  "versionCode": 1194,
-  "size": 14838164,
-  "sha256": "bd64ee4f95c91db3f4e675d82e4f06203905d823d9d29cd608a185fcf640bcec",
-  "notes": "2.22.0：界面风格三套并存（荧光暗黑 / 流光玻璃 / 杂志黑白），设置里一键切换；卡片、文字、强调色、圆角、字阶全部跟着换",
-  "forceUpdate": false,
-  "minVersionCode": 0,
-  "publishedAt": "2026-12-01T12:40:00+08:00",
-  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.22.0/gongxiazi-2.22.0.apk"
-}
+{"versionCode":1195,"versionName":"2.23.0","size":14838248,"sha256":"823cf7dd1a16a16e12316975c951b0d48c34fc2ef30d2caef5d58b72c4ec0e70","notes":"版式级三套：杂志无卡版式/玻璃真模糊/底栏与气泡按风格分支","apkUrl":"https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.23.0/gongxiazi-2.23.0.apk"}
