@@ -226,7 +226,7 @@
     }
     var lg=document.getElementById("logLatest");
     if(lg&&j.notes){
-      var rows=String(j.notes).split("\n").map(function(x){return esc(x.trim());}).filter(Boolean);
+      var rows=String(j.notes).split("\n").map(function(x){return esc(x.trim()).replace(/（\d\/2）/g,"").replace(/\(\d\/2\)/g,"");}).filter(Boolean);
       lg.innerHTML='<div class="h"><b>v'+esc(j.versionName)+'</b><time>最新</time></div><p>'+rows.join("<br>")+'</p>';
       lg.style.display="block";
     }
