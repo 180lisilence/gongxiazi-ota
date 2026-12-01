@@ -1,9 +1,11 @@
 {
- "versionCode": 1189,
- "versionName": "2.17.0",
- "changelog": "1. 我的页：所有条目图标补齐并统一着色，去掉与底部 Tab 重复的「发现」入口\n2. 退出登录改为淡红底 + 红字 + 描边，并加二次确认，避免误触\n3. 项目页：色块改为项目首字，不同项目一眼可辨\n4. 消息页：系统通知改用喇叭图标区分，未读角标移到头像右上角，时间不再挤在角标旁\n5. 移除顶部重复铃铛，未读角标统一挂到「消息」Tab 上\n6. 副标题灰色加深一档，浅底可读性提升",
- "size": 37230220,
- "sha256": "464643ce2e52cd7fd9a8819ce4efcfd03855a3ddde8ca5fd383885705dad4f9e",
- "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.17.0/gongxiazi-2.17.0.apk",
- "force": false
+  "versionName": "2.18.0",
+  "versionCode": 1190,
+  "size": 37230356,
+  "sha256": "6cc8587157428ffa3eb6afc7cbf948ebbb87e95fa23ed06a8d23aa8f8fef14ea",
+  "notes": "2.18.0：深色模式全量适配 / 全局搜索扩展 / 技能联动提示词 / 自动化日志与补跑 / 导出到系统下载 / 项目文件可编辑 / 腾讯文档入口",
+  "forceUpdate": false,
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-01T08:15:00+08:00",
+  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.18.0/gongxiazi-2.18.0.apk"
 }
