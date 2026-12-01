@@ -86,14 +86,14 @@
 <main class="wrap">
 
   <div class="hero">
-    <span class="ver"><i class="dot"></i>Android · 稳定版 v2.26.8</span>
+    <span class="ver"><i class="dot"></i>Android · <span id="verText">稳定版 v2.26.8</span></span>
     <h1>一句话下达，<br><em>一件事交付</em>。</h1>
     <p class="lead">工匣子是一个 AI 办公交付工具。把要做的事说清楚，它直接给你成品的文档、表格、演示文稿与研究报告，而不是一堆建议。</p>
     <div class="cta" id="download">
-      <a class="btn btn-p" href="https://github.com/180lisilence/gongxiazi-ota/releases/latest">⬇ 下载安卓版</a>
+      <a class="btn btn-p" id="dlMain" href="https://github.com/180lisilence/gongxiazi-ota/releases/latest">⬇ 下载安卓版</a>
       <a class="btn btn-s" href="https://github.com/180lisilence/gongxiazi-ota/releases">全部版本</a>
     </div>
-    <p class="meta">包名 com.workbuddy.app · 约 14.2 MB · Android 8.0 及以上</p>
+    <p class="meta" id="verMeta">包名 com.workbuddy.app · 约 14.2 MB · Android 8.0 及以上</p>
   </div>
 
   <section id="features">
@@ -137,6 +137,7 @@
     <h2>更新日志</h2>
     <p class="sub">每次发版都会写清楚改了什么。</p>
     <div class="log">
+      <div class="item" id="logLatest" style="display:none"></div>
       <div class="item">
         <div class="h"><b>v2.26.8</b><time>2026-12-01</time></div>
         <p>消息页新增会话搜索、置顶（列表按置顶优先）与「全部已读」，长按可置顶 / 标记未读 / 删除；项目页新增搜索与排序切换；技能库新增搜索与「只看已启用」；连接器仓库可搜索；设置新增「导出数据备份」与「粘贴备份恢复」。</p>
@@ -203,5 +204,43 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var SRC=[
+    "https://raw.githubusercontent.com/180lisilence/gongxiazi-ota/main/version.json",
+    "https://ghfast.top/https://raw.githubusercontent.com/180lisilence/gongxiazi-ota/main/version.json",
+    "http://59.110.105.227:8082/gongxiazi/version.json"
+  ];
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+  function render(j){
+    var vt=document.getElementById("verText");
+    if(vt&&j.versionName) vt.textContent="稳定版 v"+j.versionName;
+    var vm=document.getElementById("verMeta");
+    if(vm){
+      var parts=["包名 com.workbuddy.app"];
+      if(j.size) parts.push("约 "+(j.size/1048576).toFixed(1)+" MB");
+      if(j.versionCode) parts.push("code "+j.versionCode);
+      if(j.rollout!=null) parts.push("灰度 "+j.rollout+"%");
+      parts.push("Android 8.0 及以上");
+      vm.textContent=parts.join(" · ");
+    }
+    var lg=document.getElementById("logLatest");
+    if(lg&&j.notes){
+      var rows=String(j.notes).split("\n").map(function(x){return esc(x.trim());}).filter(Boolean);
+      lg.innerHTML='<div class="h"><b>v'+esc(j.versionName)+'</b><time>最新</time></div><p>'+rows.join("<br>")+'</p>';
+      lg.style.display="block";
+    }
+    var dl=document.getElementById("dlMain");
+    if(dl&&j.apkUrl) dl.href=j.apkUrl;
+  }
+  function load(i){
+    if(i>=SRC.length) return;
+    fetch(SRC[i],{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(j){
+      if(j&&j.versionName) render(j); else load(i+1);
+    }).catch(function(){load(i+1);});
+  }
+  load(0);
+})();
+</script>
 </body>
 </html>
