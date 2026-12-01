@@ -1,1 +1,1 @@
-{"versionCode":1196,"versionName":"2.24.0","size":14840844,"sha256":"6649d8a7ecd39f2f790d2cfecbc989d560cbf8146f647a643d4564d5e6de3f48","notes":"我的页版式分支：杂志编号版式/玻璃全局渐变/按钮三态","apkUrl":"https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.24.0/gongxiazi-2.24.0.apk"}
+{"versionCode":1197,"versionName":"2.25.0","size":14841212,"sha256":"07b0ed6a9c1ea3e072fac98456f981980f58c7e11d90a1bc61046e7e557ad8c4","notes":"修复更新失败：路径重复导致 404","force":false,"apkUrl":"https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.25.0/gongxiazi-2.25.0.apk"}
