@@ -1,11 +1,11 @@
 {
-  "versionName": "2.20.0",
-  "versionCode": 1192,
-  "size": 17382279,
-  "sha256": "8a5cea30b00763bed21d0a5f02785978122fb83b7a35153bcaac0c3e26c61b41",
-  "notes": "2.20.0：安装包瘦身 37.3MB → 16.6MB（仅 arm64、原生库压缩、代码混淆 + 符号表分离）",
+  "versionName": "2.21.0",
+  "versionCode": 1193,
+  "size": 14840756,
+  "sha256": "c3d6f2668d579667a3bd7a064bb6c7f133906795600bc635953368076ac0cb4c",
+  "notes": "2.21.0：清理 5MB 未用资源 / 头像转 WebP / 开启 R8 混淆与资源压缩 / 下载进度上通知栏 / 通知分类改真实字段 / 附崩溃栈符号化脚本",
   "forceUpdate": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-01T10:05:00+08:00",
-  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.20.0/gongxiazi-2.20.0.apk"
+  "publishedAt": "2026-12-01T11:20:00+08:00",
+  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.21.0/gongxiazi-2.21.0.apk"
 }
