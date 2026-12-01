@@ -702,7 +702,7 @@
   function load(i){
     if(i>=SRC.length) return;
     tryOne(SRC[i]).then(function(j){
-      if(j&&j.versionName && newer(j.versionName, BASE)) render(j);
+      if(j&&j.versionName && !newer(BASE, j.versionName)) render(j);
       else load(i+1);
     }).catch(function(){load(i+1);});
   }
