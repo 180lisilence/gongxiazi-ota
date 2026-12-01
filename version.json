@@ -1,11 +1,11 @@
 {
-  "versionName": "2.18.0",
-  "versionCode": 1190,
-  "size": 37230356,
-  "sha256": "6cc8587157428ffa3eb6afc7cbf948ebbb87e95fa23ed06a8d23aa8f8fef14ea",
-  "notes": "2.18.0：深色模式全量适配 / 全局搜索扩展 / 技能联动提示词 / 自动化日志与补跑 / 导出到系统下载 / 项目文件可编辑 / 腾讯文档入口",
+  "versionName": "2.19.0",
+  "versionCode": 1191,
+  "size": 37301320,
+  "sha256": "9f63c149ad2cb74ce8c077459ff3093789a5d14608d0cbd25fb05f5c22c1a38e",
+  "notes": "2.19.0：自适应图标与安卓12闪屏 / 主题三档（自动·浅色·深色） / 通知分类筛选 / 深色下图标与文字对比度修正 / 项目时间列对齐 / 服务端崩溃上报页",
   "forceUpdate": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-01T08:15:00+08:00",
-  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.18.0/gongxiazi-2.18.0.apk"
+  "publishedAt": "2026-12-01T09:20:00+08:00",
+  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.19.0/gongxiazi-2.19.0.apk"
 }
