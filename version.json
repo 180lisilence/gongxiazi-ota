@@ -1,1 +1,1 @@
-{"versionCode":1201,"versionName":"2.26.3","size":14848882,"sha256":"de7770608bbb741ad13bd30047728d6b712df01aaabcbd0a980c48ba288c1348","notes":"?????????????????????AI ???????????","force":false,"rollout":100,"apkUrl":"gongxiazi-2.26.3.apk"}
+{"versionCode":1201,"versionName":"2.26.3","size":14848882,"sha256":"de7770608bbb741ad13bd30047728d6b712df01aaabcbd0a980c48ba288c1348","notes":"关于页官方网站入口可用（修正原生通道名）；AI 密钥加密通道同步修正。","force":false,"rollout":100,"apkUrl":"https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.26.3/gongxiazi-2.26.3.apk"}
