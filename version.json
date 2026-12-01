@@ -1,11 +1,11 @@
 {
-  "versionName": "2.21.0",
-  "versionCode": 1193,
-  "size": 14840756,
-  "sha256": "c3d6f2668d579667a3bd7a064bb6c7f133906795600bc635953368076ac0cb4c",
-  "notes": "2.21.0：清理 5MB 未用资源 / 头像转 WebP / 开启 R8 混淆与资源压缩 / 下载进度上通知栏 / 通知分类改真实字段 / 附崩溃栈符号化脚本",
+  "versionName": "2.22.0",
+  "versionCode": 1194,
+  "size": 14838164,
+  "sha256": "bd64ee4f95c91db3f4e675d82e4f06203905d823d9d29cd608a185fcf640bcec",
+  "notes": "2.22.0：界面风格三套并存（荧光暗黑 / 流光玻璃 / 杂志黑白），设置里一键切换；卡片、文字、强调色、圆角、字阶全部跟着换",
   "forceUpdate": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-01T11:20:00+08:00",
-  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.21.0/gongxiazi-2.21.0.apk"
+  "publishedAt": "2026-12-01T12:40:00+08:00",
+  "apkUrl": "https://github.com/180lisilence/gongxiazi-ota/releases/download/v2.22.0/gongxiazi-2.22.0.apk"
 }
